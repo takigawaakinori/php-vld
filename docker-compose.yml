@@ -1,0 +1,7 @@
+services:
+  php-vld:
+    build: .
+    volumes:
+      - ./scripts:/app/scripts
+    tty: true
+    stdin_open: true
